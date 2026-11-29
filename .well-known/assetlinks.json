@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.rajon42.twa",
-    "sha256_cert_fingerprints": ["18:51:3D:A0:01:3D:C6:22:24:BE:D1:6B:11:E5:DB:3D:90:5A:70:32:5F:69:7E:D2:FE:9F:A0:EE:58:C4:BC:BA"]
+    "sha256_cert_fingerprints": ["A0:B2:0C:03:C2:0E:0E:10:6E:FA:8F:FD:D7:FC:8A:C0:8C:E0:C5:43:E1:5A:DF:57:4C:7C:C9:15:AF:DB:89:29"]
   }
 }]
