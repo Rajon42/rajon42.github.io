@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.rajon42.twa",
+    "sha256_cert_fingerprints": ["18:51:3D:A0:01:3D:C6:22:24:BE:D1:6B:11:E5:DB:3D:90:5A:70:32:5F:69:7E:D2:FE:9F:A0:EE:58:C4:BC:BA"]
+  }
+}]
